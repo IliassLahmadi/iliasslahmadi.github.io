@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iliass Lahmadi – Développeur web full stack</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF1F6;--surface:#FFFFFF;--ink:#14213D;--muted:#55607A;--line:#D3D9E5;--accent:#2F5BFF;--on-accent:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1424;--surface:#161E34;--ink:#E8ECF5;--muted:#9AA6C2;--line:#2A3452;--accent:#7C9BFF;--on-accent:#0E1424}}
+:root[data-theme="dark"]{--bg:#0E1424;--surface:#161E34;--ink:#E8ECF5;--muted:#9AA6C2;--line:#2A3452;--accent:#7C9BFF;--on-accent:#0E1424}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 "Public Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+header strong{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.1rem}
+nav{display:flex;gap:18px;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{padding:48px 0 40px}
+.hero h1{font-size:clamp(2.4rem,9vw,4.8rem);font-weight:800;letter-spacing:-.03em;max-width:12ch}
+.hero p{max-width:52ch;color:var(--muted);font-size:1.1rem;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+section{padding:40px 0}
+h2{font-size:1.9rem;font-weight:700;margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:58ch}
+.layers{display:grid;gap:0;border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--surface)}
+.layer{display:grid;grid-template-columns:1fr;gap:6px;padding:18px 20px}
+.layer+.layer{border-top:1.5px solid var(--ink)}
+.layer h3{font-size:1.15rem}
+.layer span{color:var(--muted);font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips b{font-weight:500;font-size:.9rem;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+@media(min-width:700px){.layer{grid-template-columns:200px 1fr;gap:24px;align-items:start}}
+.projects{display:grid;gap:16px}
+@media(min-width:700px){.projects{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:1.2rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .links{margin-top:auto;display:flex;gap:14px;font-size:.92rem;font-weight:500}
+.about{display:grid;gap:16px;max-width:62ch}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:28px 0 36px;color:var(--muted);font-size:.92rem}
+footer a{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <strong>Iliass Lahmadi</strong>
+  <nav aria-label="Navigation"><a href="#stack">Stack</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Je construis le web, du clic à la base de données.</h1>
+  <p>Je suis Iliass, développeur web full stack. Je conçois, développe et mets en ligne des applications rapides et maintenables.</p>
+  <div class="btns">
+    <a class="btn main" href="#projets">Voir mes projets</a>
+    <a class="btn" href="#contact">Me contacter</a>
+  </div>
+</div>
+
+<section id="stack">
+  <h2>Ma stack</h2>
+  <p class="sub">Les trois couches d’une application, et les outils que j’utilise sur chacune.</p>
+  <div class="layers">
+    <div class="layer"><div><h3>Front-end</h3><span>Ce que l’utilisateur voit</span></div>
+      <div class="chips"><b>HTML</b><b>CSS</b><b>JavaScript</b><b>React</b><b>Tailwind</b></div></div>
+    <div class="layer"><div><h3>Back-end</h3><span>La logique et l’API</span></div>
+      <div class="chips"><b>Node.js</b><b>Express</b><b>REST</b><b>Authentification</b></div></div>
+    <div class="layer"><div><h3>Données & déploiement</h3><span>Stockage et mise en ligne</span></div>
+      <div class="chips"><b>PostgreSQL</b><b>MongoDB</b><b>Git</b><b>Docker</b></div></div>
+  </div>
+</section>
+
+<section id="projets">
+  <h2>Projets</h2>
+  <p class="sub">Remplace ces trois exemples par tes vrais projets.</p>
+  <div class="projects">
+    <article class="card"><h3>[Nom du projet 1]</h3><p>Application de [type]. Ce que j’ai construit : [fonctionnalité clé]. Technos : React, Node.js, PostgreSQL.</p><div class="links"><a href="#">Démo</a><a href="#">Code</a></div></article>
+    <article class="card"><h3>[Nom du projet 2]</h3><p>Site e-commerce / dashboard / API. Problème résolu : [décris-le en une phrase].</p><div class="links"><a href="#">Démo</a><a href="#">Code</a></div></article>
+    <article class="card"><h3>[Nom du projet 3]</h3><p>Projet personnel ou freelance. Résultat : [chiffre ou retour d’un utilisateur].</p><div class="links"><a href="#">Démo</a><a href="#">Code</a></div></article>
+  </div>
+</section>
+
+<section id="about">
+  <h2>À propos</h2>
+  <div class="about">
+    <p>Je m’appelle Iliass Lahmadi, j’ai 21 ans. J’ai appris le développement web par [formation / projets personnels] et je cherche [stage / emploi / missions freelance].</p>
+    <p>Je travaille proprement : code lisible, Git au quotidien, et attention à la performance et à l’accessibilité.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">Une mission, un poste ou une question ? Écris-moi.</p>
+  <div class="btns">
+    <a class="btn main" href="mailto:ton@email.com">ton@email.com</a>
+    <a class="btn" href="https://github.com/IliassLahmadi">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/iliass-lahmadi/">LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Iliass Lahmadi. Fait à la main en HTML et CSS.</footer>
+</div>
+</body>
+</html>
